@@ -19,7 +19,7 @@
     "babel-preset-env": "^1.7.0",
     "bcrypt": "^5.1.1",
     "body-parser": "^1.20.3",
-    "bootstrap": "^4.6.2",
+    "bootstrap": "^5.0.0",
     "compression": "^1.8.1",
     "cookie-session": "^2.1.1",
     "coupon-code": "^0.4.5",
